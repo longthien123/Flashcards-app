@@ -1,0 +1,22 @@
+[
+  { "id": 1, "front": "Dog", "back": "Con chó" },
+  { "id": 2, "front": "Cat", "back": "Con mèo" },
+  { "id": 3, "front": "Chicken", "back": "Con gà" },
+  { "id": 4, "front": "Pig", "back": "Con heo" },
+  { "id": 5, "front": "Cow", "back": "Con bò" },
+  { "id": 6, "front": "Duck", "back": "Con vịt" },
+  { "id": 7, "front": "Horse", "back": "Con ngựa" },
+  { "id": 8, "front": "Sheep", "back": "Con cừu" },
+  { "id": 9, "front": "Goat", "back": "Con dê" },
+  { "id": 10, "front": "Rabbit", "back": "Con thỏ" },
+  { "id": 11, "front": "Fish", "back": "Con cá" },
+  { "id": 12, "front": "Bird", "back": "Con chim" },
+  { "id": 13, "front": "Monkey", "back": "Con khỉ" },
+  { "id": 14, "front": "Tiger", "back": "Con hổ" },
+  { "id": 15, "front": "Lion", "back": "Con sư tử" },
+  { "id": 16, "front": "Bear", "back": "Con gấu" },
+  { "id": 17, "front": "Elephant", "back": "Con voi" },
+  { "id": 18, "front": "Wolf", "back": "Con sói" },
+  { "id": 19, "front": "Fox", "back": "Con cáo" },
+  { "id": 20, "front": "Deer", "back": "Con nai" }
+]
